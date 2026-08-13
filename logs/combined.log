@@ -8,3 +8,11 @@
 {"level":"info","message":"✅ connected to MongoDB","timestamp":"2026-08-13T00:43:28.540Z"}
 {"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T17:58:47.163Z"}
 {"level":"info","message":"✅ connected to MongoDB","timestamp":"2026-08-13T17:58:47.199Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T18:19:10.967Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.cluster0.1saeqzj.mongodb.net","level":"error","message":"❌ Mongo connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","syscall":"querySrv","timestamp":"2026-08-13T18:19:10.978Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T18:28:37.220Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.cluster0.1saeqzj.mongodb.net","level":"error","message":"❌ Mongo connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","syscall":"querySrv","timestamp":"2026-08-13T18:28:37.227Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T18:29:47.540Z"}
+{"code":"ECONNREFUSED","hostname":"_mongodb._tcp.cluster0.1saeqzj.mongodb.net","level":"error","message":"❌ Mongo connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","syscall":"querySrv","timestamp":"2026-08-13T18:29:47.548Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T18:48:26.594Z"}
+{"level":"info","message":"✅ connected to MongoDB","timestamp":"2026-08-13T18:48:26.989Z"}

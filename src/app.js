@@ -5,9 +5,13 @@ import mongoose from "mongoose";
 import logger from "./logger.js"
 import healthRoutes from "./routes/health.js"
 import userRoutes from "./routes/users.js";
-
+import dns from "dns";
 
 dotenv.config();
+
+// Google DNS use karo
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
 const app = express();
 
 // middleware
