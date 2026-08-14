@@ -16,3 +16,7 @@
 {"code":"ECONNREFUSED","hostname":"_mongodb._tcp.cluster0.1saeqzj.mongodb.net","level":"error","message":"❌ Mongo connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net","stack":"Error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.1saeqzj.mongodb.net\n    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)","syscall":"querySrv","timestamp":"2026-08-13T18:29:47.548Z"}
 {"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T18:48:26.594Z"}
 {"level":"info","message":"✅ connected to MongoDB","timestamp":"2026-08-13T18:48:26.989Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T19:04:27.370Z"}
+{"level":"info","message":"✅ connected to MongoDB","timestamp":"2026-08-13T19:04:27.706Z"}
+{"level":"info","message":"Server running on port 3000","timestamp":"2026-08-13T19:08:24.858Z"}
+{"level":"info","message":"✅ connected to MongoDB","timestamp":"2026-08-13T19:08:25.204Z"}

@@ -6,6 +6,8 @@ import logger from "./logger.js"
 import healthRoutes from "./routes/health.js"
 import userRoutes from "./routes/users.js";
 import dns from "dns";
+import cors from "cors";
+
 
 dotenv.config();
 
@@ -13,6 +15,13 @@ dotenv.config();
 dns.setServers(["8.8.8.8", "8.8.4.4"]);
 
 const app = express();
+
+//cors
+app.use(cors({
+    origin:["http://localhost:5137","https://react-app-bkvn.onrender.com"],
+    methods:["GET","POST","PUT","DELETE"],
+    credentials: true,
+}))
 
 // middleware
 app.use(helmet());
